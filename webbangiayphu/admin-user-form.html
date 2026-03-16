@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thêm / Sửa tài khoản - DATTEDESPORT</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html">Admin | ⚽ DATTEDESPORT</a>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html">📊 Tổng quan</a>
+          <a href="admin-product.html">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html">📦 QL Đơn hàng</a>
+          <a href="admin-user.html" class="active">👥 QL Tài khoản</a>
+        </div>
+
+        <div class="col-md-10 p-4">
+          <h2 class="mb-4" id="form-title">Thêm tài khoản mới</h2>
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <form id="user-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="user-name" class="form-label fw-bold">Họ tên</label>
+                    <input type="text" id="user-name" class="form-control" placeholder="Nhập họ tên" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="user-email" class="form-label fw-bold">Email (Dùng để đăng nhập)</label>
+                    <input type="email" id="user-email" class="form-control" placeholder="example@gmail.com" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="user-password" class="form-label fw-bold">Mật khẩu</label>
+                    <input type="password" id="user-password" class="form-control" placeholder="Nhập mật khẩu" />
+                    <small class="text-muted">Để trống nếu là chế độ sửa và không muốn đổi pass</small>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="user-role" class="form-label fw-bold">Vai trò (Phân quyền)</label>
+                    <select id="user-role" class="form-select">
+                      <option value="user">User (Khách hàng)</option>
+                      <option value="admin">Admin (Quản trị viên)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="mt-4">
+                  <button type="submit" class="btn btn-warning px-4">Lưu tài khoản</button>
+                  <a href="admin-user.html" class="btn btn-secondary px-4">Quay lại</a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

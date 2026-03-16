@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý đơn hàng - DATTEDESPORT</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html">Admin | ⚽ DATTEDESPORT</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Xin chào, Quản trị viên</a></li>
+            <li class="nav-item"><a class="nav-link text-white" id="admin-logout-btn" href="logout.html">Đăng xuất</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html">📊 Tổng quan</a>
+          <a href="admin-product.html">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html" class="active">📦 QL Đơn hàng</a>
+          <a href="admin-user.html">👥 QL Tài khoản</a>
+        </div>
+
+        <div class="col-md-10 p-4">
+          <h2 class="mb-4">Quản lý đơn hàng</h2>
+          <div class="table-responsive">
+            <table class="table table-striped table-hover border">
+              <thead class="table-dark">
+                <tr>
+                  <th>Mã đơn</th>
+                  <th>Khách hàng</th>
+                  <th>Số điện thoại</th>
+                  <th>Địa chỉ</th>
+                  <th>Ngày đặt</th>
+                  <th class="text-end">Tổng tiền</th>
+                  <th>Trạng thái</th>
+                  <th class="text-center">Hành động</th>
+                </tr>
+              </thead>
+              <tbody id="admin-order-list" class="align-middle">
+                <tr>
+                  <td colspan="8" class="text-center">Đang tải danh sách đơn hàng...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

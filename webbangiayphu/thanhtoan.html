@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Toán - DATTEDE Sport</title>
+    <link rel="stylesheet" href="css/thanhtoan.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="header-top">
+        <div class="container">
+            <div class="header-top-left">
+                <span><i class="fas fa-phone"></i> Hotline: 090.000.1234</span>
+                <span><i class="fas fa-truck"></i> Giao hàng toàn quốc</span>
+            </div>
+            <div class="header-top-right">
+                <a href="login.html"><i class="fas fa-user"></i> Đăng nhập</a>
+                <a href="register.html"><i class="fas fa-user-plus"></i> Đăng ký</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <a href="index.html" class="logo">DATTEDE SPORT</a>
+
+            <div class="checkout-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <span>Giỏ Hàng</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span>Thanh Toán</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span>Hoàn Tất</span>
+                </div>
+            </div>
+
+            <div class="header-icons">
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="checkout-container">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Trang chủ</a> / <a href="cart.html">Giỏ hàng</a> / <strong>Thanh toán</strong>
+            </div>
+
+            <form id="checkout-form" class="checkout-layout">
+                
+                <div class="checkout-form-area">
+                    <div class="form-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-user"></i> Thông Tin Giao Hàng</h2>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Họ và Tên <span class="required">*</span></label>
+                                <input type="text" id="customer-name" placeholder="Nguyễn Văn A" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Số Điện Thoại <span class="required">*</span></label>
+                                <input type="tel" id="customer-phone" placeholder="0901234567" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Email <span class="required">*</span></label>
+                                <input type="email" id="customer-email" placeholder="example@email.com" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Địa Chỉ Nhận Hàng <span class="required">*</span></label>
+                                <input type="text" id="customer-address" placeholder="Số nhà, tên đường, phường/xã, quận/huyện..." required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label>Ghi Chú (Tùy chọn)</label>
+                                <textarea id="customer-note" rows="3" placeholder="Ví dụ: Giao giờ hành chính"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-truck"></i> Vận Chuyển & Thanh Toán</h2>
+                        </div>
+                        <div class="shipping-methods">
+                            <label class="shipping-option">
+                                <input type="radio" checked>
+                                <div class="option-content">
+                                    <span class="option-title">Giao Hàng Tiêu Chuẩn</span>
+                                    <span class="option-price">30,000₫</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="payment-methods" style="margin-top: 15px;">
+                            <label class="payment-option">
+                                <input type="radio" checked>
+                                <div class="option-content">
+                                    <span class="option-title">Thanh Toán Khi Nhận Hàng (COD)</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-card">
+                        <h3><i class="fas fa-shopping-bag"></i> Đơn Hàng Của Bạn</h3>
+
+                        <div class="cart-items" id="checkout-cart-items" style="max-height: 300px; overflow-y: auto;">
+                            </div>
+
+                        <div class="price-breakdown">
+                            <div class="price-row">
+                                <span>Tạm tính:</span>
+                                <span id="checkout-subtotal">0₫</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Phí vận chuyển:</span>
+                                <span>30,000₫</span>
+                            </div>
+                            <div class="price-row total-row">
+                                <span>Tổng cộng:</span>
+                                <span id="checkout-total" style="color: #d32f2f; font-size: 1.2rem;">0₫</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-checkout">
+                            <i class="fas fa-check-circle"></i> ĐẶT HÀNG NGAY
+                        </button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">© 2026 DATTEDE Sport – All rights reserved.</div>
+        </div>
+    </footer>
+   <script type="module" src="dist/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý giày đá bóng - DATTEDESPORT</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html">Admin | ⚽ DATTEDESPORT</a>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html">📊 Tổng quan</a>
+          <a href="admin-product.html" class="active">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html">📦 QL Đơn hàng</a>
+          <a href="admin-user.html">👥 QL Tài khoản</a>
+        </div>
+
+        <div class="col-md-10 p-4">
+          <h2 id="form-title">Cập nhật sản phẩm</h2>
+          <form id="product-form">
+            <input type="hidden" id="prod-id" />
+            
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Tên sản phẩm</label>
+                <input id="prod-title" type="text" class="form-control" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Giá (VNĐ)</label>
+                <input id="prod-price" type="number" class="form-control" required />
+              </div>
+              
+              <div class="col-md-6">
+                <label class="form-label">Ảnh sản phẩm</label>
+                <input id="prod-img-file" type="file" class="form-control" accept="image/*" />
+                <div class="mt-2">
+                    <img id="img-preview" src="" width="120" class="rounded border d-none" />
+                    <p class="small text-muted" id="img-path-display"></p>
+                </div>
+              </div>
+        
+              <div class="col-md-6">
+                <label class="form-label">Thương hiệu</label>
+                <select id="prod-brand" class="form-select">
+                  <option value="">Chọn thương hiệu</option>
+                  <option value="nike">Nike</option>
+                  <option value="adidas">Adidas</option>
+                  <option value="mizuno">Mizuno</option>
+                  <option value="puma">Puma</option>
+              </select>
+              </div>
+        
+              <div class="col-md-6">
+                <label class="form-label">Loại mặt sân (Category)</label>
+                <select id="prod-category" class="form-select">
+                  <option value="">Chọn loại sân</option>
+                  <option value="fg">Sân cỏ tự nhiên (FG)</option>
+                  <option value="tf">Sân cỏ nhân tạo (TF)</option>
+              </select>
+              </div>
+        
+              <div class="col-md-6">
+                <label class="form-label">Màu sắc</label>
+                <input id="prod-color" type="text" class="form-control" placeholder="VD: Đen/Trắng" />
+              </div>
+        
+              <div class="col-12">
+                <label class="form-label">Mô tả sản phẩm</label>
+                <textarea id="prod-desc" class="form-control" rows="3"></textarea>
+              </div>
+        
+              <div class="col-12">
+                <hr>
+                <button type="submit" class="btn btn-warning shadow-sm">Lưu sản phẩm</button>
+                <a href="admin-product.html" class="btn btn-outline-secondary">Hủy</a>
+              </div>
+            </div>
+          </form>
+        </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

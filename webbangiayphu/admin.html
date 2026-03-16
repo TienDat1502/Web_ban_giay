@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - DATTEDESPORT | Giày Đá Bóng Chính Hãng</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html">Admin | ⚽ DATTEDESPORT</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="profile.html">Xin chào, Quản trị viên</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" id="admin-logout-btn" href="logout.html">Đăng xuất</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html" class="active">📊 Tổng quan</a>
+          <a href="admin-product.html">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html">📦 QL Đơn hàng</a>
+          <a href="admin-user.html">👥 QL Tài khoản</a>
+        </div>
+
+        <div class="col-md-10 p-4">
+          <h2 class="mb-4">Tổng quan</h2>
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="card dashboard-card">
+                <div class="card-body">
+                  <h5>Sản phẩm</h5>
+                  <p class="display-6">...</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card dashboard-card">
+                <div class="card-body">
+                  <h5>Đơn hàng</h5>
+                  <p class="display-6">...</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card dashboard-card">
+                <div class="card-body">
+                  <h5>Người dùng</h5>
+                  <p class="display-6">...</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card dashboard-card">
+                <div class="card-body">
+                  <h5>Doanh thu</h5>
+                  <p class="display-6">...</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-5">
+            <div class="col-md-6">
+              <h4>Biểu đồ doanh thu từng ngày</h4>
+              <div id="revenue_chart" style="width: 100%; height: 400px"></div>
+            </div>
+            <div class="col-md-6">
+              <h4>Đơn hàng gần đây</h4>
+              <table class="table table-striped">
+                <thead>
+                  <tr>
+                    <th>Mã đơn</th>
+                    <th>Khách hàng</th>
+                    <th>Ngày đặt</th>
+                    <th>Trạng thái</th>
+                  </tr>
+                </thead>
+                <tbody id="recent-orders-list">
+                  <tr>
+                    <td colspan="4" class="text-center">Đang tải đơn hàng mới nhất...</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript">
+      google.charts.load("current", { packages: ["corechart"] });
+      google.charts.setOnLoadCallback(drawChart);
+
+      function drawChart() {
+        var data = google.visualization.arrayToDataTable([
+          ["Ngày", "Doanh thu (VNĐ)"],
+          ["29/01", 12000000],
+          ["30/01", 15000000],
+          ["31/01", 13500000],
+          ["01/02", 18000000],
+          ["02/02", 21000000],
+          ["03/02", 17500000],
+          ["04/02", 23000000],
+        ]);
+
+        var options = {
+          title: "Thống kê doanh thu tuần qua (Dữ liệu tĩnh)",
+          hAxis: { title: "Ngày" },
+          vAxis: { title: "Doanh thu (VNĐ)" },
+          legend: { position: "none" },
+          colors: ["#3b82f6"],
+          animation: { startup: true, duration: 800, easing: 'out' }
+        };
+
+        var chart = new google.visualization.ColumnChart(document.getElementById("revenue_chart"));
+        chart.draw(data, options);
+      }
+    </script>
+
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hồ Sơ Cá Nhân</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="profile-container">
+    <!-- CỘT TRÁI -->
+    <div class="profile-sidebar">
+        <img src="image/avatar.jpg" alt="Avatar" class="avatar">
+        <h2>Tiến Đạt</h2>
+        <p class="role">Khách hàng</p>
+
+        <ul class="profile-menu">
+            <li class="active"><i class="fas fa-user"></i> Thông tin cá nhân</li>
+            <li><i class="fas fa-box"></i> Đơn hàng</li>
+            <li><i class="fas fa-heart"></i> Sản phẩm yêu thích</li>
+            <li><i class="fas fa-lock"></i> Đổi mật khẩu</li>
+            <li class="logout"><i class="fas fa-sign-out-alt"></i> Đăng xuất</li>
+        </ul>
+    </div>
+
+    <!-- CỘT PHẢI -->
+    <div class="profile-content">
+        <h1>Thông tin cá nhân</h1>
+
+        <div class="profile-card">
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" value="Tiến Đạt" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" value="tiendat@gmail.com" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="text" value="0901234567" disabled>
+            </div>
+
+            <div class="form-group">
+                <label>Địa chỉ</label>
+                <textarea disabled>123 Lê Văn Sỹ, Phú Nhuận, TP.HCM</textarea>
+            </div>
+
+            <button class="btn-edit">
+                <i class="fas fa-pen"></i> Chỉnh sửa
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

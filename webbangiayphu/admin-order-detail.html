@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết đơn hàng - DATTEDESPORT</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html">Admin | ⚽ DATTEDESPORT</a>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html">📊 Tổng quan</a>
+          <a href="admin-product.html">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html" class="active">📦 QL Đơn hàng</a>
+          <a href="admin-user.html">👥 QL Tài khoản</a>
+        </div>
+
+        <div class="col-md-10 p-4">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>Chi tiết đơn hàng #<span id="detail-order-id">...</span></h2>
+            <a href="admin-order.html" class="btn btn-secondary">Quay lại danh sách</a>
+          </div>
+
+          <div class="row">
+            <div class="col-md-6">
+              <div class="card mb-4 shadow-sm">
+                <div class="card-body" id="customer-info">
+                  <h5 class="card-title text-primary">Thông tin khách hàng</h5>
+                  <p class="placeholder-glow"><span class="placeholder col-7"></span></p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card mb-4 shadow-sm">
+                <div class="card-body" id="order-summary">
+                  <h5 class="card-title text-primary">Thông tin đơn hàng</h5>
+                  <p class="placeholder-glow"><span class="placeholder col-7"></span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-4 shadow-sm">
+            <div class="card-body">
+              <h5 class="mb-3">Sản phẩm đã mua</h5>
+              <table class="table table-bordered align-middle text-end">
+                <thead class="table-light">
+                  <tr>
+                    <th class="text-start">Sản phẩm</th>
+                    <th>Số lượng</th>
+                    <th>Giá đơn vị</th>
+                    <th>Thành tiền</th>
+                  </tr>
+                </thead>
+                <tbody id="order-items-list">
+                    </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button id="btn-complete-order" class="btn btn-success">Xác nhận giao hàng</button>
+            <button id="btn-cancel-order" class="btn btn-danger">Hủy đơn hàng</button>
+            <a href="admin-order.html" class="btn btn-secondary">Quay lại</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

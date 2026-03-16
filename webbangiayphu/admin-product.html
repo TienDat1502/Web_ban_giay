@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý giày đá bóng - DATTEDESPORT</title>
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg"
+      style="background: linear-gradient(135deg, #1e3a8a, #3b82f6)"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand text-white fw-bold" href="admin.html"
+          >Admin | ⚽ DATTEDESPORT</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="profile.html"
+                >Xin chào, Quản trị viên</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" id="admin-logout-btn" href="logout.html">Đăng xuất</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <div class="col-md-2 sidebar position-sticky top-0">
+          <a href="admin.html">📊 Tổng quan</a>
+          <a href="admin-product.html" class="active">👟 QL Giày đá bóng</a>
+          <a href="admin-order.html">📦 QL Đơn hàng</a>
+          <a href="admin-user.html">👥 QL Tài khoản</a>
+        </div>
+
+        <!-- Nội dung chính -->
+        <div class="col-md-10 p-4">
+          <div class="d-flex justify-content-between align-items-center">
+            <h2 class="mb-4">Quản lý giày đá bóng</h2>
+            <a href="admin-product-form.html" class="btn btn-primary"
+              >Thêm sản phẩm</a
+            >
+          </div>
+
+          <!-- Bảng sản phẩm -->
+          <table class="table table-striped">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Sản phẩm</th>
+                <th class="text-end">Giá (VNĐ)</th>
+                <th>Thương hiệu</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody class="align-middle">
+              <tr>
+                <td>1</td>
+                <td>
+                  <img
+                  
+                  />
+                  Nike Mercurial Vapor 15
+                </td>
+                <td class="text-end">3,890,000đ</td>
+                <td>Nike</td>
+                <td>
+                  <a
+                    href="admin-product-form.html?id=1"
+                    class="btn btn-sm btn-warning"
+                    >Sửa</a
+                  >
+                  <button class="btn btn-sm btn-danger">Xóa</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="dist/admin.js"></script>
+  </body>
+</html>

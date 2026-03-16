@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATTEDE Sport - Chuyên Giày Đá Bóng Chính Hãng</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+
+<body>
+
+    <div class="header-top" >
+        <div class="container">
+            <div class="header-top-left">
+                <span><i class="fas fa-phone"></i> Hotline: 090.000.1234</span>
+                <span><i class="fas fa-truck"></i> Giao hàng toàn quốc</span>
+            </div>
+            <div class="header-top-right">
+                <a href="login.html"><i class="fas fa-user"></i> Đăng nhập</a>
+                <a href="register.html"><i class="fas fa-user-plus"></i> Đăng ký</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header" >
+        <div class="container header-flex">
+            <a href="#" class="logo">DATTEDE SPORT</a>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm tên giày, thương hiệu (Nike, Adidas...)...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+
+            <div class="header-icons">
+                <a href="#"><i class="far fa-heart"></i></a>
+                <a href="cart.html"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="category.html?cat=fg">Cỏ Tự Nhiên</a></li>
+                <li><a href="category.html?cat=tf">Cỏ Nhân Tạo</a></li>
+                <li><a href="category.html?cat=ic">Futsal</a></li>
+                <li><a href="category.html?cat=mizuno">Mizuno</a></li>
+                <li><a href="category.html?cat=accessories">Phụ kiện</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="banner-container">
+        <div class="slide active">
+            <img src="image/slideshow_1 (1).jpg" alt="Banner 1">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1>CHUYÊN GIA GIÀY ĐÁ BÓNG</h1>
+                    <p>Khám phá các dòng giày mới nhất từ Nike, Adidas, Puma và Mizuno</p>
+                    <a href="#" class="slide-btn">Xem Bộ Sưu Tập</a>
+                </div>
+            </div>
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="slide">
+            <img src="image/slideshow_2.jpg" alt="Banner 2">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1>MEMBERSHIP CHÍNH THỨC</h1>
+                    <p>Trở thành thành viên VIP - Nhận ưu đãi độc quyền và tích điểm mỗi lần mua sắm</p>
+                    <a href="#" class="slide-btn">Đăng Ký Ngay</a>
+                </div>
+            </div>
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="slide">
+            <img src="image/slideshow_4.jpg" alt="Banner 3">
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <h1>BỘ SƯU TẬP MỚI NHẤT</h1>
+                    <p>Nike Mercurial, Phantom GT2 - Công nghệ tiên tiến cho tốc độ tối đa</p>
+                    <a href="#" class="slide-btn">Mua Ngay</a>
+                </div>
+            </div>
+            <div class="progress-bar"></div>
+        </div>
+
+        <div class="nav-arrow prev">
+            <svg viewBox="0 0 24 24">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+        </div>
+
+        <div class="nav-arrow next">
+            <svg viewBox="0 0 24 24">
+                <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+            </svg>
+        </div>
+
+        <div class="slider-nav">
+            <div class="nav-dot active" data-slide="0"></div>
+            <div class="nav-dot" data-slide="1"></div>
+            <div class="nav-dot" data-slide="2"></div>
+        </div>
+    </div>
+
+    <!-- <section class="categories container">
+        <h2 class="section-title">CHỌN THEO LOẠI SÂN</h2>
+        <div class="category-grid" id="categoryList"></div>
+    </section> -->
+    
+    <section class="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">HÀNG MỚI VỀ</h2>
+                <p class="section-subtitle">Cập nhật những mẫu giày mới nhất từ các thương hiệu hàng đầu</p>
+            </div>
+    
+            <!-- JS sẽ render vào đây -->
+            <div class="product-grid" id="newArrivalList"></div>
+        </div>
+    </section>
+    
+
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">SẢN PHẨM MỚI NHẤT</h2>
+            <div class="product-grid" id="productList"></div>
+        </div>
+    </section>
+    
+    <section class="you-are-looking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">BẠN ĐANG TÌM KIẾM?</h2>
+                <p class="section-subtitle">Những sản phẩm được tìm kiếm nhiều nhất</p>
+            </div>
+    
+            <!-- JS sẽ render vào đây -->
+            <div class="product-grid" id="lookingList"></div>
+        </div>
+    </section>
+    
+
+
+    <section class="brands container">
+        <h2 class="section-title">THƯƠNG HIỆU ĐỒNG HÀNH</h2>
+        <div class="brand-grid" id="brandList"></div>
+    </section>
+    <!-- <script src="js/chitiet.js"></script> -->
+    
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>VỀ DATTEDE SPORT</h3>
+                    <p>Hệ thống cửa hàng giày đá bóng chính hãng uy tín hàng đầu Việt Nam. Cam kết chất lượng và dịch vụ tốt nhất.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>HỖ TRỢ</h3>
+                    <ul>
+                        <li><a href="#">Hướng dẫn chọn size</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Bảo hành sản phẩm</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>LIÊN HỆ</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Lê Văn Sỹ, P.13, Q.Phú Nhuận</li>
+                        <li><i class="fas fa-phone"></i> 090 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@dattedesport.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 DATTEDE Sport — All rights reserved.</div>
+        </div>
+    </footer>
+    <div id="sizeModal" class="modal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background: rgba(0,0,0,0.5);">
+        <div class="modal-content" style="background:#fff; margin:15% auto; padding:20px; width:320px; border-radius:8px; text-align:center;">
+          <h3>Chọn Size Giày</h3>
+          <div id="sizeOptions" style="display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:20px 0;">
+            </div>
+          <button id="closeSizeModal" style="background:#ccc; border:none; padding:10px 20px; border-radius:4px; cursor:pointer;">Hủy</button>
+        </div>
+      </div>
+      <div id="sizeModal" style="display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.5); justify-content:center; align-items:center;">
+        <div style="background:white; padding:20px; border-radius:8px; width:300px; text-align:center;">
+            <h3 style="margin-bottom:15px;">Chọn Size Giày</h3>
+            <div id="sizeOptions" style="display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin-bottom:20px;">
+                </div>
+            <button id="closeSizeModal" style="padding:8px 16px; border:none; background:#eee; cursor:pointer; border-radius:4px;">Hủy</button>
+        </div>
+    </div>
+      <script type="module" src="dist/app.js"></script>
+
+</body>
+</html>
