@@ -1,13 +1,3 @@
-// src/app.ts
-// ──────────────────────────────────────────────────────────────────────────
-// DATTEDE Sport — Single Entry Point
-//
-// Cách dùng trong HTML (chỉ cần 1 thêng script cho toàn site):
-//   <script src="dist/app.js"></script>
-//
-// Router đọc location.pathname, instantiate đúng controller, gọi init().
-// Thêm page mới chỉ cần: import controller + thêm 1 case vào ROUTES.
-// ──────────────────────────────────────────────────────────────────────────
 import type { IController }               from "./controllers/IController.js";
 import { HomeController }            from "./controllers/HomeController.js";
 import { CategoryController }        from "./controllers/CategoryController.js";
@@ -22,23 +12,7 @@ import { OrderHistoryController } from "./controllers/OrderHistoryController.js"
 
 const path = window.location.pathname;
 
-// if (path.includes("index.html") || path === "/") {
-//   new HomeController().init();
-// } else if (path.includes("product-detail.html")) {
-//   new ProductDetailController().init();
-// } else if (path.includes("cart.html")) {
-//   new CartController().init();
-// } else if (path.includes("thanhtoan.html")) {
-//   new CheckoutController().init();
-// } else if (path.includes("category.html")) {
-//   new CategoryController().init();
-// } else if (path.includes("order-success.html")) {
-//   new OrderSuccessController().init();
-// }
 
-// ─── ROUTE TABLE ────────────────────────────────────────────────────────────
-// Key   = pathname (phải match chính xác với file HTML)
-// Value = factory function trả về controller instance
 const ROUTES: Record<string, () => IController> = {
   "/"                  : () => new HomeController(),
   "/index.html"        : () => new HomeController(),
@@ -57,7 +31,10 @@ const ROUTES: Record<string, () => IController> = {
 // ─── BOOTSTRAP ──────────────────────────────────────────────────────────────
 function bootstrap(): void {
   initNavbar();
-  const path   = window.location.pathname;
+  let path   = window.location.pathname;
+  if (path !== "/" && !path.endsWith(".html")) {
+    path += ".html";
+  }
   const factory = ROUTES[path];
 
   if (!factory) {

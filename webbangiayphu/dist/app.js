@@ -42,7 +42,10 @@ const ROUTES = {
 // ─── BOOTSTRAP ──────────────────────────────────────────────────────────────
 function bootstrap() {
     initNavbar();
-    const path = window.location.pathname;
+    let path = window.location.pathname;
+    if (path !== "/" && !path.endsWith(".html")) {
+        path += ".html";
+    }
     const factory = ROUTES[path];
     if (!factory) {
         console.warn(`[app.ts] Không có route cho "${path}" → fallback HomeController`);
